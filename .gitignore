@@ -1,0 +1,13 @@
+# 環境変数ファイル（API Key, Webhook URLを含むため絶対公開厳禁）
+.env
+
+# Pythonキャッシュ
+__pycache__/
+*.py[cod]
+
+# 仮想環境（もし作成した場合）
+venv/
+.venv/
+
+# Docker
+.dockerignore
